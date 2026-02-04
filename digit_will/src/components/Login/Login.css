@@ -1,0 +1,142 @@
+:root {
+  --lloyds-red: #D20A11;
+  --lloyds-dark: #333333;
+  --bg-grey: #f0f2f5;
+  --white: #ffffff;
+}
+
+.login-page-wrapper {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-grey);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.login-card {
+  display: flex;
+  background: var(--white);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 100%;
+  max-width: 900px;
+  min-height: 500px;
+}
+
+.brand-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background-color: #fafafa;
+}
+
+
+.brand-logo {
+  width: 120px;  
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.brand-text {
+  color: var(--lloyds-dark);
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.4;
+}
+
+
+.form-section {
+  flex: 1;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.mobile-header {
+  display: none; 
+}
+
+.mobile-logo {
+  width: 80px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.form-section h2 {
+  margin-bottom: 30px;
+  color: var(--lloyds-dark);
+  font-size: 28px;
+  margin-top: 0;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+input:focus {
+  border-color: var(--lloyds-red);
+}
+
+.login-btn {
+  margin-top: 10px;
+  padding: 15px;
+  background-color: var(--lloyds-red);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  width: 100%;
+}
+
+.login-btn:hover {
+  background-color: #b0080e;
+}
+
+.error-msg {
+  color: var(--lloyds-red);
+  background-color: #ffe6e6;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .login-card {
+    flex-direction: column;
+    max-width: 400px;
+    min-height: auto;
+  }
+  .brand-section { display: none; } 
+  .form-section { padding: 40px 30px; align-items: center; }
+  .mobile-header { display: flex; flex-direction: column; align-items: center; margin-bottom: 30px; }
+  .form-section h2 { font-size: 24px; }
+}

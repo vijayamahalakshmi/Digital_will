@@ -1,0 +1,168 @@
+.dashboard-container {
+  min-height: 100vh;
+  background-color: #f3f4f6;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-header {
+  height: 80px;
+  background-color: white;
+  border-bottom: 1px solid #e5e5e5;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 40px;
+}
+
+.user-info {
+  font-size: 16px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logout-link {
+  color: #d20a11;
+  font-weight: 700;
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid #d20a11;
+  padding: 8px 20px;
+  border-radius: 4px;
+  transition: all 0.2s;
+  font-size: 14px;
+}
+
+.logout-link:hover {
+  background-color: #d20a11;
+  color: white;
+}
+
+.dashboard-content {
+  display: flex;
+  flex: 1;
+  padding: 40px;
+  justify-content: center;
+}
+
+.main-area {
+  flex: 1;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tabs-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.tab-btn {
+  padding: 12px 35px;
+  font-size: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  border: 1px solid #ccc;
+  background-color: white;
+  color: #555;
+  transition: all 0.2s;
+  min-width: 140px;
+}
+
+.tab-btn.active {
+  background-color: #d20a11;
+  color: white;
+  border-color: #d20a11;
+  box-shadow: 0 4px 10px rgba(210, 10, 17, 0.3);
+}
+
+.promo-bubble {
+  position: absolute;
+  top: -50px;
+  left: 290px;
+  background-color: #4caf50;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.4);
+  animation: float 3s ease-in-out infinite;
+  white-space: nowrap;
+  z-index: 10;
+}
+
+.promo-bubble::before {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 30px;
+  border-width: 8px 8px 0;
+  border-style: solid;
+  border-color: #4caf50 transparent transparent transparent;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* --- CARDS GRID --- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+.info-card {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  border-top: 4px solid #d20a11;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.info-card h3 {
+  color: #555;
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 20px;
+}
+
+.balance {
+  font-size: 36px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.account-number {
+  color: #777;
+  font-size: 14px;
+}
+
+.status-indicator {
+  display: inline-block;
+  margin-top: 15px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #006a4d;
+  background-color: #e6f7f2;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
